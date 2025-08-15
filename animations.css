@@ -1,0 +1,28 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border:20px dashed green;
+    border-right: 20px solid black;
+    border-radius: 50%;
+    position: relative;
+    animation: anime 3s ease-in 2s infinite alternate;
+}
+@keyframes anime{
+    0%{transform: rotate(0deg);
+    left: 0px;
+    font-size: small;
+    color: black;
+    background-color: aqua;
+    }
+    100%{transform: rotate(360deg);
+    left: 500px;
+    font-size: x-large;
+    color: honeydew;
+    background-color: brown;    
+    }
+}
+div:active{
+    background-image: url(kitten.avif);
+    background-size: cover;
+}
